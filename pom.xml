@@ -21,7 +21,7 @@
         <maven-executor.version>1.0.0</maven-executor.version>
 
         <pmd.version>7.30.0</pmd.version>
-        <allure.version>3.1.1</allure.version>
+        <allure.version>3.2.0</allure.version>
         <aspectj.version>1.9.27</aspectj.version>
         <aspectj.weaver.argLine>
             -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
