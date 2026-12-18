@@ -79,7 +79,7 @@ into the plugin cache. It does not require a system-wide Node.js installation.
 
 Default cache layout under `${project.basedir}/.allure`:
 
-- `node-v26.13.1-<os>-<arch>`: private Node.js runtime
+- `node-v26.15.1-<os>-<arch>`: private Node.js runtime
 - `allure-3.33.0`: installed Allure 3 package
 - `bin/allure` or `bin/allure.bat`: generated launcher used by the plugin
 
